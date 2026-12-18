@@ -144,3 +144,5 @@ npx skills add . --list
 ```
 
 MIT licensed. See [LICENSE](LICENSE).
+
+<!-- Last updated: 2026-12-18 -->
