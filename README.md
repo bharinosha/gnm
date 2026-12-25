@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bharinosha.github.io/gnm/"><img src="docs/assets/banner.svg" alt="GNM" width="100%"></a>
+  <a href="https://bharinosha.github.io/gnm/"><img src="https://github.com/bharinosha/gnm/raw/main/docs/assets/banner.svg" alt="GNM" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://bharinosha.github.io/gnm/"><b>⬆ Essential Tutorial Docs</b></a></p>
